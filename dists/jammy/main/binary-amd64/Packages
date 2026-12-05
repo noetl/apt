@@ -531,3 +531,16 @@ Section: utils
 Priority: optional
 Description: NoETL workflow automation CLI
 
+Package: noetl
+Version: 6.4.7-1
+Architecture: amd64
+Maintainer: NoETL <support@noetl.io>
+Filename: pool/main/noetl_6.4.7-1_amd64.deb
+Size: 39320734
+MD5sum: 375b9b429fab093d3074735b76739fd8
+SHA1: c879220aa3f8f5568ab6d7efb6d084b041d39156
+SHA256: 9b5a00d4b47d528382632c934dcf84e5ba4508af032fba016b5d85afb57254de
+Section: utils
+Priority: optional
+Description: NoETL workflow automation CLI
+
