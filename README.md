@@ -24,10 +24,6 @@ Use `noble` instead of `jammy` on Ubuntu 24.04.
 
 - Package: `noetl`
 - CLI source: `noetl/cli`
-- Indexed version: `2.13.0-1`
-- Indexed architecture: `amd64`
-
-The current `v2.13.0` CLI release does not publish an arm64 Debian artifact.
-Do not index older arm64 packages as current. Add arm64 back to the APT
-metadata only after `noetl/cli` publishes a matching arm64 `.deb` for the same
-CLI version.
+- Indexed version: `9.2.0-1`
+- Indexed architectures: `amd64`, `arm64`
+- Suites: `jammy`, `noble`
