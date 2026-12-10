@@ -24,6 +24,6 @@ Use `noble` instead of `jammy` on Ubuntu 24.04.
 
 - Package: `noetl`
 - CLI source: `noetl/cli`
-- Indexed version: `9.2.1-1`
+- Indexed version: `9.14.0-1`
 - Indexed architectures: `amd64`, `arm64`
 - Suites: `jammy`, `noble`
