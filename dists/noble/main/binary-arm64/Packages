@@ -552,3 +552,16 @@ Section: utils
 Priority: optional
 Description: NoETL workflow automation CLI
 
+Package: noetl
+Version: 9.9.0-1
+Architecture: arm64
+Maintainer: NoETL <support@noetl.io>
+Filename: pool/main/noetl_9.9.0-1_arm64.deb
+Size: 38829174
+MD5sum: 3f24a4fd6c61fa80c6907e803ec0981c
+SHA1: 6770ac631d91d22d8a8399520d0f02c38dc5ce0a
+SHA256: 00eff5c91cf2b03e04422da0e1ea5ce00e76078de2dc1a5f0c97505eee56b257
+Section: utils
+Priority: optional
+Description: NoETL workflow automation CLI
+
